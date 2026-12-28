@@ -45,6 +45,10 @@ npm start
 
 The site opens at http://localhost:3000 and expects the API at http://127.0.0.1:8000.
 
+The database starts empty. To add course categories, create an admin with `python manage.py createsuperuser` and use http://127.0.0.1:8000/admin.
+
+Set `DJANGO_SECRET_KEY` to keep a fixed secret key. Without it, a new one is made each time the server starts.
+
 ## Known limits
 
 This is a student project and isn't ready for production. Passwords are stored as plain text, and the API doesn't check who is making a request.

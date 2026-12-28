@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Local data
+*.sqlite3
+lms_api/media/
+lms_api/course_imgs/
+.env
+
+# Node
+node_modules/
